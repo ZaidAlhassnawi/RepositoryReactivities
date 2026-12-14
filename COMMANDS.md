@@ -151,6 +151,11 @@ dotnet new classlib -n Application
 ```powershell
 dotnet sln add Application
 ```
+**Comment:** Add MediatR to the Application project for CQRS request handling.
+
+```powershell
+dotnet add package MediatR --version 12.5.0
+```
 
 ## Persistence project
 
